@@ -1,1 +1,1 @@
-Welcome to the PttChrome wiki!
+Welcome to the PttChrome for CTB wiki!
